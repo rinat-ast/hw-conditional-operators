@@ -6,7 +6,7 @@ public class Main {
     public static void main(String[] args) {
 
         //task 1
-        int age = 17;
+        int age = 19;
         if (age >= 18) {
             System.out.println("Если возраст человека равен " + age + ", то он совершеннолетний");
         } else {
@@ -31,7 +31,7 @@ public class Main {
             System.out.println("Скорость превышена!!!");
             System.out.println("Если скорость " + carSpeed + ", то  придется заплатить штраф.");
 
-        }//task4 System.out.println("Если возраст человека равен " + humanAge + " лет, то ему нужно ходить");
+        }//task4 System.out.println("Если возраст человека равен "+ humanAge +" лет, то ему нужно ходить");
         int humanAge = 25;
         if (humanAge >= 2 && humanAge <= 6) {
             System.out.println("Если возраст человека равен " + humanAge + " лет, то ему нужно ходить в детский сад.");
@@ -44,25 +44,27 @@ public class Main {
             System.out.println("Если возраст человека равен " + humanAge + " лет, то ему пора ходить на работу.");
         }
 
-        //task5 System.out.println("Если возраст ребенка равен " + childАge+ ", то ему … (в зависимости от возраста дописать нужное: нельзя кататься на аттракционе, можно кататься на аттракционе в сопровождении / без сопровождения взрослого)");
-        int childАge = 2;
+        //task5 System.out.println("Если возраст ребенка равен "+ childAge+", то ему … (в зависимости от возраста дописать нужное: нельзя кататься на аттракционе, можно кататься на аттракционе в сопровождении / без сопровождения взрослого)");
+        int childAge = 2;
         boolean parent = !true;
-        if (childАge < 5) {
-            System.out.println("Если возраст ребенка равен " + childАge + " лет, то ему нельзя кататься на аттракционе.");
-        } else if (childАge > 5 && childАge <= 14) {
+        if (childAge < 5) {
+            System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему нельзя кататься на аттракционе.");
+        } else if (childAge > 5 && childAge <= 14) {
             if (parent) {
-                System.out.println("Если возраст ребенка равен " + childАge + " лет, то ему можно кататься на аттракционе в сопровождении взрослого.");
+                System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему можно кататься на аттракционе в сопровождении взрослого.");
             } else {
-                System.out.println("Если возраст ребенка равен " + childАge + " лет, то ему нельзя кататься на аттракционе без сопровождения взрослого.");
+                System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему нельзя кататься на аттракционе без сопровождения взрослого.");
             }
         } else {
-            System.out.println("Если возраст ребенка равен " + childАge + " лет, то ему можно кататься на аттракционе без сопровождения взрослого.");
+            System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему можно кататься на аттракционе без сопровождения взрослого.");
         }
         //task6
         int stanPosition = 42;
         int sitPosition = 60;
         int stanTicket = 42;
         int sitTicket = 10;
+
+
         //boolean freeSitPosition = sitingPosition != sitingSpaceIsOccupied;
         //boolean freeStanPosition = standingPosition != standingSpaceIsOccupied;
         int DifStan = stanPosition - stanTicket;
