@@ -65,16 +65,15 @@ public class Main {
         int sitTicket = 10;
 
 
-        //boolean freeSitPosition = sitingPosition != sitingSpaceIsOccupied;
-        //boolean freeStanPosition = standingPosition != standingSpaceIsOccupied;
-        int DifStan = stanPosition - stanTicket;
-        int DifSit = sitPosition - sitTicket;
+
+        int difStan = stanPosition - stanTicket;
+        int difSit = sitPosition - sitTicket;
         if (sitPosition > sitTicket && stanPosition > stanTicket) {
-            System.out.println("В вагоне есть свободные места: " + DifStan + " стоячих и " + DifSit + " сидячих места.");
+            System.out.println("В вагоне есть свободные места: " + difStan + " стоячих и " + difSit + " сидячих места.");
         } else if (sitPosition == sitTicket && stanPosition > stanTicket) {
-            System.out.println("В вагоне есть свободные места: " + DifStan + " стоячих места, свободных сидячих мест нет.");
+            System.out.println("В вагоне есть свободные места: " + difStan + " стоячих места, свободных сидячих мест нет.");
         } else if (sitPosition > sitTicket && stanPosition == stanPosition) {
-            System.out.println("В вагоне есть свободные места: " + DifSit + " сидячих места места, свободных стоячих мест нет.");
+            System.out.println("В вагоне есть свободные места: " + difSit + " сидячих места места, свободных стоячих мест нет.");
         } else {
             System.out.println("Вагон полностью забит");
         }
