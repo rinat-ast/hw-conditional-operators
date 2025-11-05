@@ -59,24 +59,22 @@ public class Main {
             System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему можно кататься на аттракционе без сопровождения взрослого.");
         }
         //task6
-        int stanPosition = 42;
-        int sitPosition = 60;
-        int stanTicket = 42;
-        int sitTicket = 10;
-
-
-
-        int difStan = stanPosition - stanTicket;
-        int difSit = sitPosition - sitTicket;
-        if (sitPosition > sitTicket && stanPosition > stanTicket) {
-            System.out.println("В вагоне есть свободные места: " + difStan + " стоячих и " + difSit + " сидячих места.");
-        } else if (sitPosition == sitTicket && stanPosition > stanTicket) {
-            System.out.println("В вагоне есть свободные места: " + difStan + " стоячих места, свободных сидячих мест нет.");
-        } else if (sitPosition > sitTicket && stanPosition == stanPosition) {
-            System.out.println("В вагоне есть свободные места: " + difSit + " сидячих места места, свободных стоячих мест нет.");
+        //int stanPosition = 42;
+        int sit = 60;
+        //int stanTicket = 42;
+        int ticket = 66;
+        int totalPlace = 102;
+        int difStan = totalPlace - ticket;
+        int difSit = sit - ticket;
+        if (sit > ticket) {
+            System.out.println("В вагоне есть: " + difSit + " сидячих места.");
+        } else if (sit < ticket && ticket < totalPlace) {
+            System.out.println("В вагоне есть только: " + difStan + " стоячих места.");
         } else {
-            System.out.println("Вагон полностью забит");
+            System.out.println("Вагон полностью забит.");
+
         }
+
         //task7
         int one = 12;
         int two = 24;
