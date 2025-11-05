@@ -1,15 +1,90 @@
+import java.sql.SQLOutput;
+
 //TIP To <b>Run</b> code, press <shortcut actionId="Run"/> or
 // click the <icon src="AllIcons.Actions.Execute"/> icon in the gutter.
 public class Main {
     public static void main(String[] args) {
-        //TIP Press <shortcut actionId="ShowIntentionActions"/> with your caret at the highlighted text
-        // to see how IntelliJ IDEA suggests fixing it.
-        System.out.printf("Hello and welcome!");
 
-        for (int i = 1; i <= 5; i++) {
-            //TIP Press <shortcut actionId="Debug"/> to start debugging your code. We have set one <icon src="AllIcons.Debugger.Db_set_breakpoint"/> breakpoint
-            // for you, but you can always add more by pressing <shortcut actionId="ToggleLineBreakpoint"/>.
-            System.out.println("i = " + i);
+        //task 1
+        int age = 19;
+        if (age >= 18) {
+            System.out.println("Если возраст человека равен " + age + ", то он совершеннолетний");
+        } else {
+            System.out.println("Если возраст человека равен " + age + ", то он не достиг совершеннолетия, нужно немного подождать");
+
+        }
+        //task2
+        int airTemperature = 2;
+        if (airTemperature < 5) {
+            System.out.println("На улице холодно, нужно надеть шапку");
+            System.out.println("На улице " + airTemperature + " градусов, надеть шапку.");
+        } else {
+            System.out.println("Сегодня тепло, можно идти без шапки");
+            System.out.println("На улице " + airTemperature + " градусов, можно идти без шапки.");
+        }
+        //task3
+        int carSpeed = 60;
+        if (carSpeed < 60) {
+            System.out.println("Превышения скорости нет.");
+            System.out.println("Если скорость " + carSpeed + ", то можно ездить спокойно».");
+        } else {
+            System.out.println("Скорость превышена!!!");
+            System.out.println("Если скорость " + carSpeed + ", то  придется заплатить штраф.");
+
+        }//task4 System.out.println("Если возраст человека равен "+ humanAge +" лет, то ему нужно ходить");
+        int humanAge = 25;
+        if (humanAge >= 2 && humanAge <= 6) {
+            System.out.println("Если возраст человека равен " + humanAge + " лет, то ему нужно ходить в детский сад.");
+        } else if (humanAge >= 7 && humanAge <= 17) {
+            System.out.println("Если возраст человека равен " + humanAge + " лет, то ему нужно ходить в школу.");
+
+        } else if (humanAge >= 18 && humanAge <= 24) {
+            System.out.println("Если возраст человека равен " + humanAge + " лет, то его место в университете.");
+        } else {
+            System.out.println("Если возраст человека равен " + humanAge + " лет, то ему пора ходить на работу.");
+        }
+
+        //task5 System.out.println("Если возраст ребенка равен "+ childAge+", то ему … (в зависимости от возраста дописать нужное: нельзя кататься на аттракционе, можно кататься на аттракционе в сопровождении / без сопровождения взрослого)");
+        int childAge = 2;
+        boolean parent = !true;
+        if (childAge < 5) {
+            System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему нельзя кататься на аттракционе.");
+        } else if (childAge > 5 && childAge <= 14) {
+            if (parent) {
+                System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему можно кататься на аттракционе в сопровождении взрослого.");
+            } else {
+                System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему нельзя кататься на аттракционе без сопровождения взрослого.");
+            }
+        } else {
+            System.out.println("Если возраст ребенка равен " + childAge + " лет, то ему можно кататься на аттракционе без сопровождения взрослого.");
+        }
+        //task6
+        //int stanPosition = 42;
+        int sit = 60;
+        //int stanTicket = 42;
+        int ticket = 66;
+        int totalPlace = 102;
+        int difStan = totalPlace - ticket;
+        int difSit = sit - ticket;
+        if (sit > ticket) {
+            System.out.println("В вагоне есть: " + difSit + " сидячих места.");
+        } else if (sit < ticket && ticket < totalPlace) {
+            System.out.println("В вагоне есть только: " + difStan + " стоячих места.");
+        } else {
+            System.out.println("Вагон полностью забит.");
+
+        }
+
+        //task7
+        int one = 12;
+        int two = 24;
+        int three = 34;
+        if (one > two && one > three) {
+            System.out.println("Самое большое число - " + one);
+        } else if (two > one && two > three) {
+            System.out.println("Самое большое число - " + two);
+        } else {
+            System.out.println("Самое большое число - " + three);
         }
     }
 }
